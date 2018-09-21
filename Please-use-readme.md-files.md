@@ -1,0 +1,1 @@
+Please use [readme.md](https://github.com/pragmatismo-io/BotServer) files.
